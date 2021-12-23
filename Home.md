@@ -21,4 +21,4 @@ In OOP getters and setters are used to read and modify state of an object and fo
 
 And last but not least, serialization\deserialization of templated types. It would be nice to write a serialization\deserialization of std::vector as a template, instead of writing an individual code for each instance of std::vector. And even more, it would be nice to have an option to write a general serializer\deserializer for all the containers in a single templated function. There is a sample showing how you can do it.
 
-The library is heavely relied on C++20 features. Concepts instead of SFINAE tricks and ranges helped to shrink the library size and reduced unnecessary template instantiations to minimum.
+The library is heavely relied on C++20 features. Concepts instead of SFINAE tricks and ranges helped to shrink the library size and reduced unnecessary templates instantiations to minimum.
