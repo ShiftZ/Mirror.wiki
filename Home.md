@@ -15,6 +15,7 @@ This library was designed with these goals in mind:
 - based on the latest C++ features
 
 Basically, the reflectoin must be as close to native as possible. The old fashioned reflection libraries tipically requires out of class property registrations. If C++ had a reflection, it would have no such external registration requirements.
+
 Some implementations lack custom property getters and setters. This is important thing to have when serializing\deserializing complex classes.
 In OOP getters and setters are used to read and modify state of an object and for a good reason. In many cases you just can not modify a data field of an object without invalidating the object's state. Deserialization is no different, it must use setters and getters, otherwise it breaks a fundamental OOP principle.
 
