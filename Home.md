@@ -24,4 +24,4 @@ And last but not least, serialization\deserialization of templated types. It wou
 The library heavily relies on C++20 features. Concepts instead of SFINAE tricks and ranges helped to shrink the library size and reduced unnecessary template instantiations to minimum.
 
 # Lua bind
-Lua bind is a good example of how reflection can be used to integrate lua scripting into your application. It allows to read\write data fields and call methods of native c++ objects with lua code. It's not a part of the library itself, but you can find it in the 'Addons' folder and a sample how to use it in the root directory.
+Lua bind is a good example of how reflection can be used to integrate lua scripting into your application. It allows to read\write data fields and call methods of native c++ objects with lua code. It's not a part of the library itself, it is built on top of it. You can find it in the 'Addons' folder and a sample how to use it in the root directory.
