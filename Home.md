@@ -22,3 +22,6 @@ In OOP getters and setters are used to read and modify the state of an object an
 And last but not least, serialization\deserialization of templated types. It would be nice to write a serialization\deserialization of std::vector as a template, instead of writing an individual code for each instance of std::vector. And even more, it would be nice to have an option to write a general serializer\deserializer for all the containers in a single templated function. There is a sample showing how you can do it.
 
 The library heavily relies on C++20 features. Concepts instead of SFINAE tricks and ranges helped to shrink the library size and reduced unnecessary template instantiations to minimum.
+
+# Lua bind
+Lua bind is a good example how reflection can be used to integrate lua scripting into your applicatoin. It allows to read\write data fields and call methods of native c++ objects with lua code. It's not a part of the library itself, but you can find it in Addons folder and a sample how to use it in the root directory.
