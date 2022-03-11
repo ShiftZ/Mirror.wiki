@@ -41,10 +41,12 @@ struct Cat
 `
 
 There are two ways to get the reflected information for the struct:
+
 `
 Class* cat_class = Cat::Class::GetClass();
 `
 or
+
 `
 Cat cat;
 Class* cat_class = cat.GetClass();
