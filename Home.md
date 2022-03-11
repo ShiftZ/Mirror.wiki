@@ -50,4 +50,14 @@ Cat cat;
 Class* cat_class = cat.GetClass();
 ```
 cat_class now can be used to obtain information about class\struct properties and methods, class\struct name, bases, heirs and more.
-For more details please refer to the provided samples.
+Properties can be used to get and set values:
+```
+const Property* name = cat_class->GetProperty("name");
+name->SetValue(alice, string("Alice"));
+```
+or using a shortcut:
+```
+Mirror::SetValue(cat, "name", string("Alice"));
+```
+
+For deeper diving please refer to the provided samples.
