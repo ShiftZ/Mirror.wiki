@@ -36,7 +36,7 @@ struct Cat
 	STRUCT(Cat)
 	std::string PROPERTY(name);
 	int PROPERTY(lifes) = 9;
-	void METHOD(SayMeow) { std::cout << "Meow"; }
+	void METHOD(SayMeow)() { std::cout << "Meow"; }
 };
 ```
 
