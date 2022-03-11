@@ -29,6 +29,7 @@ Lua bind is a good example of how reflection can be used to integrate lua script
 # Basic usage
 "MirrorExpress.h" is the header that contains everything you need to start. It contains predefined macros for class\struct and property declarations.
 Now you can declare a struct and its properties:
+
 `
 #include "MirrorExpress.h"
 
@@ -45,6 +46,7 @@ There are two ways to get the reflected information for the struct:
 `
 Class* cat_class = Cat::Class::GetClass();
 `
+
 or
 
 `
