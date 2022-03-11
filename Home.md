@@ -54,10 +54,14 @@ Properties can be used to get and set values:
 ```
 const Property* name = cat_class->GetProperty("name");
 name->SetValue(alice, string("Alice"));
+
+const Property* lifes = cat_class->GetProperty("lifes");
+int lifes = lifes->GetValue<int>(cat);
 ```
-or using a shortcut:
+or using shortcuts:
 ```
 Mirror::SetValue(cat, "name", string("Alice"));
+int lifes = Mirror::GetValue<int>(cat, "lifes");
 ```
 
 For deeper diving please refer to the provided samples.
